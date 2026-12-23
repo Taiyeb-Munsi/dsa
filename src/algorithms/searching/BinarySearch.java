@@ -1,4 +1,4 @@
-package searching;
+package algorithms.searching;
 
 public class BinarySearch {
     static int binarysearch(int[] arr, int key) {
@@ -7,7 +7,7 @@ public class BinarySearch {
         int mid;
 
         while(left < right) {
-            mid = (right - left) / 2 + left;
+            mid = (left + right) / 2;
             if(arr[mid] == key) {
                 return mid;
             } else if(arr[mid] > key) {

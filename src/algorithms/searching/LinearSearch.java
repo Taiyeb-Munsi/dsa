@@ -1,4 +1,4 @@
-package searching;
+package algorithms.searching;
 
 public class LinearSearch {
     static int linearsearch(int[] arr, int key) {
