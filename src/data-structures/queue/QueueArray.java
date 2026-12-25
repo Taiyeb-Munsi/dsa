@@ -1,6 +1,5 @@
-package queue;
+package data_structure.queue;
 
-import java.util.Queue;
 import java.util.Scanner;
 
 public class QueueArray {

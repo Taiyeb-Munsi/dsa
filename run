@@ -1,0 +1,6 @@
+#!/bin/sh
+set -e 
+
+gradle compileJava
+printf "\n\n"
+java -cp build/classes/java/main "$@"

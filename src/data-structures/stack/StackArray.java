@@ -1,4 +1,4 @@
-package stack;
+package data_stucture.stack;
 
 import java.util.Scanner;
 
